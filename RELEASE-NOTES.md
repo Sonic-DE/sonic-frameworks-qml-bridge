@@ -2,6 +2,10 @@
 
 Sonic Frameworks QML Bridge connects SonicDE's modern interface components to the rest of the desktop, including drag and drop and shared settings.
 
+## 6.33.0 (2026-12-29)
+
+No SonicDE-specific changes in this release; it brings the package up to date with upstream.
+
 ## 6.31.0 (2026-10-20)
 
 - Behind the scenes: carried over a small drag-and-drop code cleanup from 6.30.0.1 and updated the version number for this release.
